@@ -2,3 +2,4 @@ devops daily tasks
 1. learn git commands
 2.Practise GitHub push and pull
 3.understand git branches 
+practise git pull from github
