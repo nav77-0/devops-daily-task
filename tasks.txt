@@ -4,3 +4,4 @@ Practise GitHub push and pull
 understand git branches 
 practice git pull form GitHub
 learn terraform
+11. learn ansible
